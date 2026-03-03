@@ -135,7 +135,18 @@ print(new_list)
     [87, 55, 42, 23, 15, 10, 2]
 
 
-## 
+### Unpacking Lists
+
+
+```python
+num_list = [55, 87, 23, 42, 2, 10, 15]
+print(num_list)
+print(*num_list)
+```
+
+    [55, 87, 23, 42, 2, 10, 15]
+    55 87 23 42 2 10 15
+
 
 ## Heterogeneous Lists
 
@@ -288,19 +299,19 @@ This is a bad approach for three reasons:
 for num in odds:
     print(num)
 len(odds)
+
+for i, num in enumerate(odds):
+    print(f"index:{i} Value:{num}")
 ```
 
     1
     3
     5
     7
-
-
-
-
-
-    4
-
+    index:0 Value:1
+    index:1 Value:3
+    index:2 Value:5
+    index:3 Value:7
 
 
 * The syntax for a for loop is `for variable in collection:`
@@ -1007,6 +1018,26 @@ print(outer('helium'))
 ```
 
     hm
+
+
+### Args and Key word args
+
+
+```python
+def order_pizza(size, *toppings, **details):
+    print(size)
+    for topping in toppings:
+        print(topping)
+    for key, val in details.items():
+        print(f"{key=} and {val=}")
+order_pizza("Medium", "Pineapple", "Olives", "Chicken", {'instructions':'Leave it on the proch', 'tip': '$5'})
+```
+
+    Medium
+    Pineapple
+    Olives
+    Chicken
+    {'instructions': 'Leave it on the proch', 'tip': '$5'}
 
 
 
