@@ -117,6 +117,26 @@ print(grocery_list[0][1])
     bananas
 
 
+### Sorting Lists
+
+
+```python
+num_list = [55, 87, 23, 42, 2, 10, 15]
+num_list.sort()
+print(num_list)
+num_list.sort(reverse=True)
+print(num_list)
+new_list = sorted(num_list, reverse=True)
+print(new_list)
+```
+
+    [2, 10, 15, 23, 42, 55, 87]
+    [87, 55, 42, 23, 15, 10, 2]
+    [87, 55, 42, 23, 15, 10, 2]
+
+
+## 
+
 ## Heterogeneous Lists
 
 * Lists in Python can contain elements of different types. Example:
